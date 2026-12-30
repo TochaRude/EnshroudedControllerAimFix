@@ -1,0 +1,4 @@
+dist/
+loader/build/
+*.h
+*.log
